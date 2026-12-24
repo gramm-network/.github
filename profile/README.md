@@ -18,4 +18,8 @@ Für mehr **Nährstoffdichte, Proteinversorgung und Kräfteerhalt** vom eigenen 
 
 ---
 
+### Offizielle Profile & Verzeichnisse
+
+[Offizielle Website (gramm.network)](https://gramm.network/) · [LinkedIn](https://www.linkedin.com/company/usegramm/) · [G2 (inkl. Capterra-Netzwerk)](https://www.g2.com/products/gramm/reviews) · [Crunchbase](https://www.crunchbase.com/organization/gramm-e927) · [AlternativeTo](https://alternativeto.net/software/gramm/about/)
+
 *Gramm ([gramm.network](https://gramm.network/)) ist operative Küchensoftware im Browser neben bestehendem ERP und KIS — strikt ohne Patientendaten (revDSG und DSGVO ab Bauart), kein Medizinprodukt und kein Hardware-Verkäufer für Scanner. Kontakt: `hello@gramm.network` (Schweiz).*
