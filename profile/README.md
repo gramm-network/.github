@@ -1,8 +1,10 @@
 # Gramm — Damit jedes Gramm zählt.
 
-**Schweizer Rezeptsoftware & herstellerneutrale Foodscanner-Anbindung für Akutspitäler, Reha-Kliniken, Alters- und Pflegezentren, Mensen und Grossküchen im DACH-Raum.**
+**Schweizer Rezeptsoftware & herstellerneutrale Foodscanner-Anbindung nach dem Food-First-Prinzip für Akutspitäler, Reha-Kliniken, Alters- und Pflegezentren, Mensen und Grossküchen im DACH-Raum.**
 
-[gramm.network](https://gramm.network/) · [Rezeptsoftware Grossküche](https://gramm.network/rezeptsoftware-grosskueche/) · [Foodscanner Software](https://gramm.network/foodscanner-spital-pflegeheim/) · [Tellerrest-Rechner (CHF/EUR)](https://gramm.network/rechner-tellerrest-foodwaste/) · [2-Seiten-PDF-Leitfaden](https://gramm.network/guides/gramm-leitfaden-rezeptsoftware-foodscanner-schweiz.pdf)
+Für mehr **Nährstoffdichte, Proteinversorgung und Kräfteerhalt** vom eigenen Teller — gegen Food Waste, **stille Unterversorgung**, **Eiweisslücken**, **Mangelernährung (Malnutrition)** und **Sarkopenie**, strikt ohne Patientendaten (Zero-PII nach revDSG und DSGVO).
+
+[gramm.network](https://gramm.network/) · [Rezeptsoftware Grossküche](https://gramm.network/rezeptsoftware-grosskueche/) · [Foodscanner Software](https://gramm.network/foodscanner-spital-pflegeheim/) · [Klinische Ernährung & Food First](https://gramm.network/klinische-ernaehrung-spital/) · [Pflegeheim & Kräfteerhalt](https://gramm.network/pflegeheim-altersheim/) · [Tellerrest-Rechner (CHF/EUR)](https://gramm.network/rechner-tellerrest-foodwaste/) · [2-Seiten-PDF-Leitfaden](https://gramm.network/guides/gramm-leitfaden-rezeptsoftware-foodscanner-schweiz.pdf)
 
 ---
 
@@ -12,7 +14,7 @@
 | :--- | :--- | :--- |
 | **[rezeptsoftware-pflichtenheft-schweiz](https://github.com/gramm-network/rezeptsoftware-pflichtenheft-schweiz)** | 8-Punkte-Pflichtenheft für Ausschreibungen und Evaluationen (Garverlust, BLV, 14 Allergene, IDDSI-Konsistenzstufen, Preiswächter, Zero-PII) | Spitalleitung, Heimleitung, Küchenleitung, IT |
 | **[foodscanner-spital-zeropii-leitfaden](https://github.com/gramm-network/foodscanner-spital-zeropii-leitfaden)** | Herstellerneutraler Methodenvergleich (3-Eimer-Stichprobe, KI-Abfallwaage, optischer Foodscanner) & Zero-PII-Datenschutz-Trennwand | Gastronomieleitung, Ernährungstherapie, Datenschutz |
-| **[dach-foodwaste-evidenz](https://github.com/gramm-network/dach-foodwaste-evidenz)** | Peer-reviewed Primärquellen zu Tellerrest und Mangelernährung in Schweiz, Deutschland und Österreich (BAG, EFFORT, CEPTON, nutritionDay) | Direktion, Medizin, Pflege, Fachpublikum |
+| **[dach-foodwaste-evidenz](https://github.com/gramm-network/dach-foodwaste-evidenz)** | Peer-reviewed Primärquellen & DACH-Wandel 2027 (BAG, EFFORT, CEPTON, nutritionDay, MiGeL/GESKES 2027, MQI, KHAG, Food First, Sarkopenie) | Direktion, Medizin, Pflege, Fachpublikum |
 
 ---
 
